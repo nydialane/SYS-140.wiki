@@ -1,1 +1,3 @@
 Reading 1/22/2024 - Week 1
+
+In the readings for this week, I learned how to count in binary. I found it really interesting to understand how people and computers can read just 1s and 0s as different numbers. I also learned how alphanumeric language works and how we use it in URLs. I also learned about the Hexadecimal notion and how that language uses a mix of numbers and letters. Lastly, I learned more about the different bases and what they mean regarding the number systems used with computer code.
