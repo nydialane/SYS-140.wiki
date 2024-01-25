@@ -1,6 +1,6 @@
 Reading 1/25/2024 - Week 2
 
-**What are the types of cache in the processor and what do they do?**
+``**What are the types of cache in the processor and what do they do?**``
 
 L1- Fast memory located inside the processor
 L2- Fast memory located inside the processor housing, but not inside the processor.
