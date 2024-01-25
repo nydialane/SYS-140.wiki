@@ -1,0 +1,1 @@
+![](https://www.ghibli.jp/works/kimitachi/#frame&gid=1&pid=7)
