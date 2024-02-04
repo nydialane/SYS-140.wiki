@@ -14,6 +14,7 @@ Look at the apps being run and how much RAM they recommend. Try to plan to add m
 Create a diagram to visualize the system setup and look at the documentation on the motherboard for rules of what you can and can’t use or do. 
 
 `2. What is Windows Disk Caching?`
+
 This is when the computer keeps the popular data in RAM that way larger applications can access it easier. 
 
 `3.  Give an example of Flash Memory and why it is used instead of RAM memory.`
