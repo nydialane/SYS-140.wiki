@@ -2,10 +2,15 @@ Reading 2/5/24 - Week 3 - Memory
 
 `1.When planning a memory installation or upgrade, what must you determine first?`
 1. What chip capacities can be used for the system?
+
           This can be found by researching the motherboard 
+
 2. How much memory is needed? 
+
            Look at the apps being run and how much RAM they recommend. Try to plan to add more.
+
 3. What are the capacities of each chip that can go in each bank?
+
            Create a diagram to visualize the system setup and look at the documentation on the motherboard for rules of what you can and can’t use or do. 
 
 `2. What is Windows Disk Caching?`
