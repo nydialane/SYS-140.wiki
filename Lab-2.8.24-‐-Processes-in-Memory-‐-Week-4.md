@@ -1,4 +1,4 @@
-Lab 2.8.24 - Processes in Memory - 
+Lab 2.8.24 - Processes in Memory - Week 4
 
 `1. What does the program Volatility or vol.exe do?`
 
