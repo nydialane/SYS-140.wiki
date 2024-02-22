@@ -1,4 +1,4 @@
-**Lab - 2.22.24 - Hardware Compatibility**
+**Lab 2.22.24 - Hardware Compatibility**
 
 `1. What are case form factors and list three.`
 
