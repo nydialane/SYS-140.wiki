@@ -1,4 +1,4 @@
-Lab 2.26.24 - Picking Parts - Week 6
+Lab 1.26.24 - Picking Parts - Week 6
 
 `1. When selecting a CPU, what are 2 specifications that might prevent compatibility with software?`
 
