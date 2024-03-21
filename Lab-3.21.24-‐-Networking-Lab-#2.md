@@ -1,5 +1,5 @@
 
-**For your journal, list the column headers in TCPView and explain what each of them lists. **
+**For your journal, list the column headers in TCPView and explain what each of them lists.**
 
 
 `Process Name: `
