@@ -8,7 +8,7 @@ Bash scripts use the .sp extension and python uses .py
 
 `3. In python, words after the # symbol are used for what?`
 
-# is used in python to comment out a line.
+'#' is used in python to comment out a line.
 
 `4. Why is it necessary to include python3 before the script name when running a python script but not a bash script?`
 
